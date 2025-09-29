@@ -1,0 +1,28 @@
+import React, { useReducer } from "react";
+
+
+export const initialState = { cart: [] };
+
+
+ export function reducer(state, action) {
+    switch (action.type) {
+        case "ADD":
+            return { cart: [...state.cart, action.product] }
+       
+
+        case "REMOVE":
+            let index = state.cart.findIndex(item  => item.id===action.id);
+            const updateCart=[...state.cart]
+            updateCart.splice(index,1);
+            return {cart:updateCart};
+
+
+           // return { cart: state.cart.filter((item) => item.id !== action.id) };
+
+        case "CLEAR":
+            return { cart: [] };
+
+        default:
+            return state;
+    }
+}

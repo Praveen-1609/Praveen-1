@@ -1,0 +1,61 @@
+  .Header{
+    border: 0 solid rgb(137, 137, 137);
+    background-color: rgb(231, 231, 231);
+
+}
+.ulHeader{
+    display: flex;
+    list-style-type: none ;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    width:auto;
+    justify-content: space-between;
+    color: rgb(red, green, blue) ;
+    padding:0;
+    margin:0;
+    height: 50px;
+   align-items: center;
+   
+
+    
+}
+
+.ulHeader.hover{
+    cursor: pointer;
+}
+    /* .headerContainer{
+        border: 0 solid rgba(219, 212, 212, 1);
+        background-color: rgba(238, 235, 235, 1);
+        padding:0 20px ;
+
+    }
+  
+  .headerList{
+ 
+    display: 'flex';
+    list-style: none;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    height: 50;
+    color: 'black'; 
+  } */
+    /* headerList: {
+    
+    display: 'flex',
+    listStyleType: 'none',
+    fontFamily: "'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif",
+    fontSize: 20,
+    justifyContent: 'space-between',
+   alignItems: 'center',
+    padding: 0,
+    margin: 0,
+    height: 50,
+    color: 'black', // Or any valid color
+  } */
+       /* border: '0 solid rgba(219, 212, 212, 1)'; */
+    /* backgroundColor: 'rgba(238, 235, 235, 1)';
+    padding: '0 20px';
+  }, */
